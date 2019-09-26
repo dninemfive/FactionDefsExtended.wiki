@@ -15,7 +15,7 @@ If you're making the mod in question, simply add the tag `<modExtensions`, then 
 </PawnKindDef>
 ```
 
-For a full list of available tags, see the relevant files linked below. Generally, only variables marked `public` are implemented, and comments (prefaced by `//` or `/*` and shown in green) are ignored.
+For a full list of available tags, see the relevant files linked below. Generally, only variables marked `public` are implemented, and comments (prefaced by `//` or `/*` and shown in gray) are ignored.
 
 [PawnKindDef extension](https://github.com/dninemfive/FactionDefsExtended/blob/master/Source/FactionDefsExpanded/PawnKindDefME.cs)
 
