@@ -8,14 +8,13 @@ If you're making the mod in question, simply add the tag `<modExtensions`, then 
     ...
     <modExtensions>
         <li Class="D9Extended.PawnKindDefME">
-            <maleProportion>.49</maleProportion>
-            <!-- include any more variables as needed -->
+            <!-- include any variables you want to control -->
         </li>
     </modExtensions>
 </PawnKindDef>
 ```
 
-For a full list of available tags, see the relevant files linked below. Generally, only variables marked `public` are implemented, and comments (prefaced by `//` or `/*` and shown in gray) are ignored.
+For a full list of available tags, see the relevant files linked below. Generally, only variables marked `public` are implemented, and comments (prefaced by `//` or `/*` and shown in gray) are ignored. You can omit any variables you don't care about, and they will be generated as the vanilla game would.
 
 [PawnKindDef extension](https://github.com/dninemfive/FactionDefsExtended/blob/master/Source/FactionDefsExpanded/PawnKindDefME.cs)
 
