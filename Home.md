@@ -1,4 +1,5 @@
 Welcome to the FactionDefsExtended wiki!
 
-[h1]Overview[/h1]
+# Overview
+
 Currently, this mod primarily extends pawn generation.
